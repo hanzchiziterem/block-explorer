@@ -1,0 +1,8 @@
+{
+  "name": "Block Explorer",
+  "description": "Geospatial intelligence interface for exploring cities, urban grids, architectural morphology, and coordinates with Google Maps Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
